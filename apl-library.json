@@ -1,0 +1,20 @@
+{
+  "name": "claude_sdk_lite",
+  "package": "claude-sdk-lite",
+  "version": "1.0.0",
+  "title": "مكتبة claude_sdk_lite — مكتبة claude_sdk_lite للغة APL للغة APL",
+  "description": "مكتبة claude_sdk_lite للغة APL. كلمات عربية للغة APL تلف حزمة claude_sdk_lite.",
+  "entry": "claude_sdk_lite_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "claude-sdk-lite"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "claude_sdk_lite"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-claude_sdk_lite"
+}
